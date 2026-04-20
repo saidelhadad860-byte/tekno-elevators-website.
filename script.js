@@ -1,5 +1,4 @@
 document.addEventListener("DOMContentLoaded", function () {
-
   const items = document.querySelectorAll(".item");
 
   items.forEach((item, i) => {
@@ -12,5 +11,4 @@ document.addEventListener("DOMContentLoaded", function () {
       item.style.transform = "translateY(0)";
     }, i * 100);
   });
-
 });

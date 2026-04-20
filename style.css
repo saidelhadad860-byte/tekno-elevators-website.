@@ -1,7 +1,8 @@
-body {
+٠body {
   margin: 0;
   font-family: Arial;
   text-align: center;
+  background: #f5f5f5;
 }
 
 /* HEADER */
@@ -15,32 +16,40 @@ header {
   width: 90px;
 }
 
+/* NAV */
+.nav {
+  background: #222;
+  padding: 10px;
+}
+
+.nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
 /* HERO */
 .hero {
   background: linear-gradient(to right, #111, #444);
   color: white;
-  padding: 70px 20px;
+  padding: 60px;
 }
 
 /* SERVICES */
-.services {
-  padding: 40px;
-}
-
 .cards {
   display: flex;
-  gap: 15px;
   justify-content: center;
+  gap: 15px;
   flex-wrap: wrap;
 }
 
 .card {
-  background: #eee;
+  background: white;
   padding: 15px;
   border-radius: 10px;
 }
 
-/* GALLERY */
+/* GRID */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -63,7 +72,6 @@ header {
 
 .item p {
   padding: 10px;
-  font-weight: bold;
 }
 
 /* CONTACT */
@@ -76,10 +84,9 @@ header {
 .buttons a {
   display: inline-block;
   margin: 10px;
-  padding: 12px 18px;
+  padding: 12px;
   border-radius: 8px;
   text-decoration: none;
-  font-weight: bold;
 }
 
 .call {
